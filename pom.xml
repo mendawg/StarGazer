@@ -4,9 +4,8 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <!-- Zmień na dane swojego projektu -->
-    <groupId>com.twojapaczka</groupId>
-    <artifactId>moj-projekt-javafx</artifactId>
+    <groupId>pl.edu.pw.mini</groupId>
+    <artifactId>stargazer</artifactId>
     <version>1.0-SNAPSHOT</version>
     <name>Moj Projekt JavaFX</name>
 
@@ -14,7 +13,6 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
-        <!-- Jedno miejsce do zarządzania wersją JavaFX -->
         <javafx.version>21.0.5</javafx.version>
     </properties>
 
@@ -36,7 +34,6 @@
 
     <build>
         <plugins>
-            <!-- Kompilator Javy -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
@@ -47,13 +44,11 @@
                 </configuration>
             </plugin>
 
-            <!-- Wtyczka do uruchamiania JavaFX -->
             <plugin>
                 <groupId>org.openjfx</groupId>
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.8</version>
                 <configuration>
-                    <!-- Zmień na pełną ścieżkę do klasy z metodą main (paczka.NazwaKlasy) -->
                     <mainClass>pl.edu.pw.mini.backend.Main</mainClass>
                 </configuration>
             </plugin>
