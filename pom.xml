@@ -7,7 +7,7 @@
     <groupId>pl.edu.pw.mini</groupId>
     <artifactId>stargazer</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>Moj Projekt JavaFX</name>
+    <name>StarGazer</name>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
